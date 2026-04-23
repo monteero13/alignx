@@ -1,0 +1,13 @@
+alignx.egg-info
+*.egg-info/
+
+alignx/core/__pycache__
+
+alignx/mappers/__pycache__
+
+alignx/utils/__pycache__
+
+alignx/__pycache__
+
+reports/
+temp/

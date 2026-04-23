@@ -1,0 +1,27 @@
+[project]
+name = "alignx"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy",
+    "rdflib",
+    "rapidfuzz",
+    "requests",
+    "sentence-transformers>=5.2.3",
+    "torch>=2.10.0",
+    "networkx>=3.6.1",
+    "owlready2>=0.50",
+    "fastapi>=0.133.0",
+    "uvicorn>=0.41.0",
+    "python-multipart>=0.0.22",
+]
+
+[tool.setuptools]
+packages = ["alignx"]
+
+[tool.uv.workspace]
+members = [
+    "examples",
+]

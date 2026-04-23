@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+.git/
+.gitignore
+node_modules/
+frontend/.next/
+reports/
+temp/
+alignx.egg-info/
+dist/
+build/
